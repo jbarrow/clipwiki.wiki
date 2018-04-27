@@ -1,0 +1,1 @@
+The [CLIP Wiki](https://wiki.umiacs.umd.edu/clip/clipwiki/index.php?title=Main_Page) exists (and is a wonderful resource), but I don't want to clog it up with information specific to my own research.
